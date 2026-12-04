@@ -16,7 +16,7 @@ make.fun house ladder through the env.
 | search | iterative deepening, PVS re-search, late move reductions, transposition table, killer and history ordering |
 | leaves | capture-only quiescence, forced-capture extension at depth 0 |
 | eval | material, piece-square tables, king centrality, defender bonus, back-rank guard, tempo, draw-aware fade near the 40-ply no-capture draw |
-| clock | a share of the remaining clock per remaining game, capped per move, with a node budget so a repeat run picks the same moves |
+| clock | a fixed node budget per move (15000 nodes), never the wall clock, so a replay picks the same moves |
 
 ## Notes on strength
 
